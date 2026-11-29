@@ -29,8 +29,8 @@ mvn verify
 - Test results (Surefire): `target/surefire-reports`
 - Coverage report (JaCoCo): `target/site/jacoco/index.html`. The minimum is 80 % of the lines.
 
-> Until Step 3 the coverage check only shows a warning (`haltOnFailure` is `false` in `pom.xml`), because the program
-> is written before its tests. Pair 1 sets `haltOnFailure` to `true` in Step 3 (D-004).
+> The coverage check fails the build when the lines covered are below 80 % (`haltOnFailure` is `true` in `pom.xml`,
+> D-004), the figure of the statement. Pair 1 sets it in Step 3.
 
 ## Run the program
 
