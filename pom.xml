@@ -61,8 +61,8 @@
               <goal>check</goal>
             </goals>
             <configuration>
-              <!-- D-004: only a warning until Step 3; Pair 1 sets it to true then -->
-              <haltOnFailure>false</haltOnFailure>
+              <!-- D-004: Step 3 fails the build when the lines covered are below 80 % -->
+              <haltOnFailure>true</haltOnFailure>
               <rules>
                 <rule>
                   <element>BUNDLE</element>
