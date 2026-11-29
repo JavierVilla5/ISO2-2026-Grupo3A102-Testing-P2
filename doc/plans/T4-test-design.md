@@ -21,17 +21,17 @@ No production code and no test is changed.
 
 ## Steps
 Tick each step with the hash of its commit (green `mvn -B verify`).
-- [ ] 1. Sections 1–4 and the rest of the design in `TW.02.01-test-design.md`.
-- [ ] 2. PDF `ISO2-2026-Grupo3A102-Testing-P2.pdf`.
+- [x] 1. Sections 1–4 and the rest of the design in `TW.02.01-test-design.md`. `898464f`
+- [x] 2. PDF `ISO2-2026-Grupo3A102-Testing-P2.pdf`. `0339af6`
 
 ## Verification
-- [ ] Every point of the issues is checked.
-- [ ] The expected results of the constructor and `select` cases match the program on `develop` (`2d50e72`).
-- [ ] Pairwise checked with PICT 3.7.4.
-- [ ] `mvn -B verify` is green.
+- [x] Every point of the issues is checked.
+- [x] The expected results of the constructor and `select` cases match the program on `develop` (`2d50e72`).
+- [x] Pairwise checked with PICT 3.7.4.
+- [x] `mvn -B verify` is green.
 
 ## Status
 - **In progress:** nothing
-- **Next step:** step 1
+- **Next step:** review and approval of the pull request to `develop`
 - **Open questions:** none
 - **Last update:** 29/11/2026, David
