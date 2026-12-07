@@ -1,5 +1,11 @@
 # TW.02.01 – Test design of Problem 2 (Scholarships) – Step 2 – Pair 3 (Denis-Alexandru Ionescu Telibasa, Rodrigo Muñoz Martín, David Calzado Olmo)
 
+| Step | Responsible pair |
+|---|---|
+| 1. Program | Pair 2 (Adam Gouram El Bouhali, Javier Villanueva Crespo) |
+| 2. Test design | Pair 3 (Denis-Alexandru Ionescu Telibasa, Rodrigo Muñoz Martín, David Calzado Olmo) |
+| 3. JUnit tests | Pair 1 (Marcos Loro Carrasco, Ignacio Romero Torres) |
+
 **Baseline.** Statement ET.02.03; code and decisions Q1–Q8 of the README on `develop` (`2d50e72`) of ISO2-2026-Grupo3A102-Testing-P2; main repository issue #160. Each test case (TC) is one test method for Pair 1.
 
 ## 1. Pseudocode
